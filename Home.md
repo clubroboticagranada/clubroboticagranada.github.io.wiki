@@ -1,0 +1,1 @@
+Bienvenid@s al Wiki del Club de Tecnología,Programación y Robótica de Granada.
