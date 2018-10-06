@@ -1,1 +1,1 @@
-_Club de Tecnología Programación y Robótica de Granada
+Club de Tecnología Programación y Robótica de Granada
